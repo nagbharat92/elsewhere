@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "depth": "region",
+  "built_at": "2026-10-19T08:16:34.696451+00:00",
+  "state": "observed",
+  "quality_flags": [
+    "co_mention_not_bilateral_relation",
+    "audit_pending_or_external"
+  ],
+  "target_import_day": "2026-10-18",
+  "publication_window": null,
+  "captured_at": "2026-10-19T08:11:16.005787+00:00",
+  "reason": null,
+  "units": "Complete 192-file English+translingual GKG ingestion day; literal URL document-country co-mentions, not geopolitical relations.",
+  "edges": [
+    {
+      "id": "RS--US",
+      "from_fips": "RS",
+      "to_fips": "US",
+      "from_name": "Russia",
+      "to_name": "United States",
+      "doc_count": 5466,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "UP--US",
+      "from_fips": "UP",
+      "to_fips": "US",
+      "from_name": "Ukraine",
+      "to_name": "United States",
+      "doc_count": 4472,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "IR--US",
+      "from_fips": "IR",
+      "to_fips": "US",
+      "from_name": "Iran",
+      "to_name": "United States",
+      "doc_count": 3863,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "FR--US",
+      "from_fips": "FR",
+      "to_fips": "US",
+      "from_name": "France",
+      "to_name": "United States",
+      "doc_count": 3209,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "CH--US",
+      "from_fips": "CH",
+      "to_fips": "US",
+      "from_name": "China",
+      "to_name": "United States",
+      "doc_count": 3121,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "UK--US",
+      "from_fips": "UK",
+      "to_fips": "US",
+      "from_name": "United Kingdom",
+      "to_name": "United States",
+      "doc_count": 3024,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "IS--US",
+      "from_fips": "IS",
+      "to_fips": "US",
+      "from_name": "Israel",
+      "to_name": "United States",
+      "doc_count": 2995,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "FR--IT",
+      "from_fips": "FR",
+      "to_fips": "IT",
+      "from_name": "France",
+      "to_name": "Italy",
+      "doc_count": 2714,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "GM--US",
+      "from_fips": "GM",
+      "to_fips": "US",
+      "from_name": "Germany",
+      "to_name": "United States",
+      "doc_count": 2064,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "CA--US",
+      "from_fips": "CA",
+      "to_fips": "US",
+      "from_name": "Canada",
+      "to_name": "United States",
+      "doc_count": 1942,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "FR--GM",
+      "from_fips": "FR",
+      "to_fips": "GM",
+      "from_name": "France",
+      "to_name": "Germany",
+      "doc_count": 1878,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "BE--FR",
+      "from_fips": "BE",
+      "to_fips": "FR",
+      "from_name": "Belgium",
+      "to_name": "France",
+      "doc_count": 1868,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": [
+        {
+          "source_host": "aa.com.tr",
+          "url": "https://aa.com.tr/en/europe/195-arrested-as-education-protests-turn-violent-in-belgium/4092597"
+        }
+      ]
+    },
+    {
+      "id": "IT--US",
+      "from_fips": "IT",
+      "to_fips": "US",
+      "from_name": "Italy",
+      "to_name": "United States",
+      "doc_count": 1799,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": [
+        {
+          "source_host": "24tv.ua",
+          "url": "https://24tv.ua/geopolitics/papa-rimskiy-lev-xiv-zustrivsya-viryanami-vatikani-pislya-operatsiyi_n3162934"
+        },
+        {
+          "source_host": "24tv.ua",
+          "url": "https://24tv.ua/geopolitics/ru/papa-rimskij-lev-xiv-vstretilsja-s-verujushhimi-v-vatikane-posle-operacii-po-povodu-raka_n3162955"
+        }
+      ]
+    },
+    {
+      "id": "FR--SP",
+      "from_fips": "FR",
+      "to_fips": "SP",
+      "from_name": "France",
+      "to_name": "Spain",
+      "doc_count": 1798,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": [
+        {
+          "source_host": "acento.com.do",
+          "url": "https://acento.com.do/opinion/el-ocaso-del-estado-de-bienestar-9772457.html"
+        },
+        {
+          "source_host": "alfax.mk",
+          "url": "https://alfax.mk/barcelona-barazon-rekordin-historik-te-real-madridit-el-clasico-mund-ta-shkruaje-historine/"
+        }
+      ]
+    },
+    {
+      "id": "FR--UK",
+      "from_fips": "FR",
+      "to_fips": "UK",
+      "from_name": "France",
+      "to_name": "United Kingdom",
+      "doc_count": 1622,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "MX--US",
+      "from_fips": "MX",
+      "to_fips": "US",
+      "from_name": "Mexico",
+      "to_name": "United States",
+      "doc_count": 1532,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "SP--US",
+      "from_fips": "SP",
+      "to_fips": "US",
+      "from_name": "Spain",
+      "to_name": "United States",
+      "doc_count": 1508,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": [
+        {
+          "source_host": "abc17news.com",
+          "url": "https://abc17news.com/news/national-world/cnn-national/2026/10/18/what-we-know-about-the-victims-of-the-bend-school-shooting/"
+        }
+      ]
+    },
+    {
+      "id": "JA--US",
+      "from_fips": "JA",
+      "to_fips": "US",
+      "from_name": "Japan",
+      "to_name": "United States",
+      "doc_count": 1487,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "AR--US",
+      "from_fips": "AR",
+      "to_fips": "US",
+      "from_name": "Argentina",
+      "to_name": "United States",
+      "doc_count": 1455,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    },
+    {
+      "id": "IN--US",
+      "from_fips": "IN",
+      "to_fips": "US",
+      "from_name": "India",
+      "to_name": "United States",
+      "doc_count": 1418,
+      "type": "co_mention_untyped",
+      "type_basis": "GKG country-set intersection only; no bilateral inference.",
+      "state": "observed",
+      "evidence": []
+    }
+  ]
+}

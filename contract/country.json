@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "depth": "country",
+  "built_at": "2026-10-19T08:16:34.696451+00:00",
+  "state": "observed",
+  "quality_flags": [
+    "timed_observation_in_progress"
+  ],
+  "captured_at": "2026-10-19T08:14:57.962885+00:00",
+  "observation_complete": false,
+  "newsrooms": [
+    {
+      "id": "npr",
+      "country_iso2": "US",
+      "publisher": "NPR",
+      "edition": null,
+      "language": "en",
+      "time_zone": "America/New_York",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T04:14:40.640545-04:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://www.npr.org/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:40.640545+00:00",
+          "url": "https://www.npr.org/2026/10/18/nx-s1-6007384/trump-to-close-and-renovate-d-c-golf-course-despite-legal-battle"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:40.640545+00:00",
+          "url": "https://www.npr.org/2026/10/18/nx-s1-5978762/maria-elvira-salazar-immigration-trump"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:40.640545+00:00",
+          "url": "https://www.npr.org/2026/10/18/nx-s1-5711243/american-girl-40-samantha-fiona-davis"
+        }
+      ]
+    },
+    {
+      "id": "g1",
+      "country_iso2": "BR",
+      "publisher": "G1",
+      "edition": null,
+      "language": "pt",
+      "time_zone": "America/Sao_Paulo",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T05:14:42.841979-03:00",
+      "state": "unavailable",
+      "quality_flags": [
+        "parse_error"
+      ],
+      "homepage": "https://g1.globo.com/",
+      "leads": []
+    },
+    {
+      "id": "france24",
+      "country_iso2": "FR",
+      "publisher": "France 24",
+      "edition": null,
+      "language": "fr",
+      "time_zone": "Europe/Paris",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T10:14:43.738819+02:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://www.france24.com/fr/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:43.738819+00:00",
+          "url": "https://www.france24.com/fr/france/20261019-en-direct-macron-refuse-d%C3%A9mission-nu%C3%B1ez-demande-nouveaux-modes-action-contre-casseurs"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:43.738819+00:00",
+          "url": "https://www.france24.com/fr/france/20261019-apr%C3%A8s-des-manifestations-qui-ont-vir%C3%A9-au-chaos-l-ex%C3%A9cutif-somm%C3%A9-de-rendre-des-comptes"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:43.738819+00:00",
+          "url": "https://www.france24.com/fr/moyen-orient/20261019-loin-critiques-accablent-france-emmanuel-macron-tourn%C3%A9e-golfe"
+        }
+      ]
+    },
+    {
+      "id": "aajtak",
+      "country_iso2": "IN",
+      "publisher": "Aaj Tak",
+      "edition": null,
+      "language": "hi",
+      "time_zone": "Asia/Kolkata",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T13:44:46.644730+05:30",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://www.aajtak.in/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:46.644730+00:00",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/tiger-shroff-firing-case-update-kota-sp-briefing-3-accused-arrested-from-train-tmova-dskc-2674707-2026-10-19"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:46.644730+00:00",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/shraddha-dubey-arrest-or-granted-bail-she-traveled-from-nepal-to-lucknow-police-unable-locate-her-lclg-rpti-2674739-2026-10-19"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:46.644730+00:00",
+          "url": "https://www.aajtak.in/elections/assembly-chunav/story/uttar-pradesh-yadav-community-politics-power-demographics-influence-akhilesh-yadav-ntcpkb-dskc-2674715-2026-10-19"
+        }
+      ]
+    },
+    {
+      "id": "nhk",
+      "country_iso2": "JP",
+      "publisher": "NHK",
+      "edition": null,
+      "language": "ja",
+      "time_zone": "Asia/Tokyo",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T17:14:47.487713+09:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://news.web.nhk/newsweb/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:47.487713+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261019de61537"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:47.487713+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261019de61594"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:47.487713+00:00",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261019de61556"
+        }
+      ]
+    },
+    {
+      "id": "aljazeera",
+      "country_iso2": "QA",
+      "publisher": "Al Jazeera Arabic",
+      "edition": null,
+      "language": "ar",
+      "time_zone": "Asia/Qatar",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T11:14:47.901380+03:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://www.aljazeera.net/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:47.901380+00:00",
+          "url": "https://www.aljazeera.net/news/liveblog/2026/10/19/اليمن-مباشر-استمرار-الاشتباكات-في-باب"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:47.901380+00:00",
+          "url": "https://www.aljazeera.net/news/liveblog/2026/10/19/اليمن-مباشر-استمرار-الاشتباكات-في-باب"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:47.901380+00:00",
+          "url": "https://www.aljazeera.net/news/liveblog/2026/10/19/اليمن-مباشر-استمرار-الاشتباكات-في-باب"
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "country_iso2": "KE",
+      "publisher": "The Standard",
+      "edition": null,
+      "language": "en",
+      "time_zone": "Africa/Nairobi",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T11:14:48.765284+03:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://www.standardmedia.co.ke/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:48.765284+00:00",
+          "url": "https://www.standardmedia.co.ke/rift-valley/article/2001560404/ruto-moi-fallout-states-daring-occupation-as-armed-gsu-storm-mois-family-property"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:48.765284+00:00",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001560403/president-rutos-hustler-promise-faces-test-of-livelihoods"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:48.765284+00:00",
+          "url": "https://www.standardmedia.co.ke/crime-and-justice/article/2001560401/shakahola-deaths-paul-makenzi-awaits-judgment"
+        }
+      ]
+    },
+    {
+      "id": "sabc",
+      "country_iso2": "ZA",
+      "publisher": "SABC News",
+      "edition": null,
+      "language": "en",
+      "time_zone": "Africa/Johannesburg",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T10:14:51.719659+02:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://www.sabcnews.com/sabcnews/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:51.719659+00:00",
+          "url": "https://www.sabcnews.com/sabcnews/masemola-aims-to-unite-saps-strengthen-its-institutional-integrity"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:51.719659+00:00",
+          "url": "https://www.sabcnews.com/sabcnews/live-trc-cases-inquiry-former-president-thabo-mbeki-appears"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:51.719659+00:00",
+          "url": "https://www.sabcnews.com/sabcnews/mozambique-sa-to-commemorate-40-years-since-samora-machels-death"
+        }
+      ]
+    },
+    {
+      "id": "agenciabrasil",
+      "country_iso2": "BR",
+      "publisher": "Agência Brasil",
+      "edition": null,
+      "language": "pt",
+      "time_zone": "America/Sao_Paulo",
+      "local_day": "2026-10-19",
+      "captured_at": "2026-10-19T05:14:52.255502-03:00",
+      "state": "observed",
+      "quality_flags": [],
+      "homepage": "https://agenciabrasil.ebc.com.br/",
+      "leads": [
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:52.255502+00:00",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/eleicoes-quem-nao-votou-no-primeiro-turno-pode-participar-do-segundo"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:52.255502+00:00",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/ato-em-apoio-democracia-e-lula-reune-milhares-em-copacabana"
+        },
+        {
+          "published_at": null,
+          "observed_at": "2026-10-19T08:14:52.255502+00:00",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/campanha-de-flavio-bolsonaro-realiza-manifestacao-na-paulista"
+        }
+      ]
+    }
+  ]
+}

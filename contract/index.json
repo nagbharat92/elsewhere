@@ -1,0 +1,1481 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-10-19T08:16:34.696451+00:00",
+  "states": [
+    "observed",
+    "unavailable",
+    "stale",
+    "sparse",
+    "no_observed_matches"
+  ],
+  "state_rule": "State describes observation. quality_flags can combine stale, sparse, or no_observed_matches. Null is missing, never an implicit zero.",
+  "crosswalk": [
+    {
+      "name": "Fiji",
+      "iso2": "FJ",
+      "geography_key": "FJ",
+      "fips": "FJ",
+      "iso2_raw": "FJ",
+      "n3_raw": "242"
+    },
+    {
+      "name": "United Republic of Tanzania",
+      "iso2": "TZ",
+      "geography_key": "TZ",
+      "fips": "TZ",
+      "iso2_raw": "TZ",
+      "n3_raw": "834"
+    },
+    {
+      "name": "Western Sahara",
+      "iso2": "EH",
+      "geography_key": "EH",
+      "fips": "WI",
+      "iso2_raw": "EH",
+      "n3_raw": "732"
+    },
+    {
+      "name": "Canada",
+      "iso2": "CA",
+      "geography_key": "CA",
+      "fips": "CA",
+      "iso2_raw": "CA",
+      "n3_raw": "124"
+    },
+    {
+      "name": "United States of America",
+      "iso2": "US",
+      "geography_key": "US",
+      "fips": "US",
+      "iso2_raw": "US",
+      "n3_raw": "840"
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "KZ",
+      "geography_key": "KZ",
+      "fips": "KZ",
+      "iso2_raw": "KZ",
+      "n3_raw": "398"
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "UZ",
+      "geography_key": "UZ",
+      "fips": "UZ",
+      "iso2_raw": "UZ",
+      "n3_raw": "860"
+    },
+    {
+      "name": "Papua New Guinea",
+      "iso2": "PG",
+      "geography_key": "PG",
+      "fips": "PP",
+      "iso2_raw": "PG",
+      "n3_raw": "598"
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "ID",
+      "geography_key": "ID",
+      "fips": "ID",
+      "iso2_raw": "ID",
+      "n3_raw": "360"
+    },
+    {
+      "name": "Argentina",
+      "iso2": "AR",
+      "geography_key": "AR",
+      "fips": "AR",
+      "iso2_raw": "AR",
+      "n3_raw": "032"
+    },
+    {
+      "name": "Chile",
+      "iso2": "CL",
+      "geography_key": "CL",
+      "fips": "CI",
+      "iso2_raw": "CL",
+      "n3_raw": "152"
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "iso2": "CD",
+      "geography_key": "CD",
+      "fips": "CG",
+      "iso2_raw": "CD",
+      "n3_raw": "180"
+    },
+    {
+      "name": "Somalia",
+      "iso2": "SO",
+      "geography_key": "SO",
+      "fips": "SO",
+      "iso2_raw": "SO",
+      "n3_raw": "706"
+    },
+    {
+      "name": "Kenya",
+      "iso2": "KE",
+      "geography_key": "KE",
+      "fips": "KE",
+      "iso2_raw": "KE",
+      "n3_raw": "404"
+    },
+    {
+      "name": "Sudan",
+      "iso2": "SD",
+      "geography_key": "SD",
+      "fips": "SU",
+      "iso2_raw": "SD",
+      "n3_raw": "729"
+    },
+    {
+      "name": "Chad",
+      "iso2": "TD",
+      "geography_key": "TD",
+      "fips": "CD",
+      "iso2_raw": "TD",
+      "n3_raw": "148"
+    },
+    {
+      "name": "Haiti",
+      "iso2": "HT",
+      "geography_key": "HT",
+      "fips": "HA",
+      "iso2_raw": "HT",
+      "n3_raw": "332"
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "DO",
+      "geography_key": "DO",
+      "fips": "DR",
+      "iso2_raw": "DO",
+      "n3_raw": "214"
+    },
+    {
+      "name": "Russia",
+      "iso2": "RU",
+      "geography_key": "RU",
+      "fips": "RS",
+      "iso2_raw": "RU",
+      "n3_raw": "643"
+    },
+    {
+      "name": "The Bahamas",
+      "iso2": "BS",
+      "geography_key": "BS",
+      "fips": "BF",
+      "iso2_raw": "BS",
+      "n3_raw": "044"
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "FK",
+      "geography_key": "FK",
+      "fips": "FK",
+      "iso2_raw": "FK",
+      "n3_raw": "238"
+    },
+    {
+      "name": "Norway",
+      "iso2": "NO",
+      "geography_key": "NO",
+      "fips": null,
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Greenland",
+      "iso2": "GL",
+      "geography_key": "GL",
+      "fips": "GL",
+      "iso2_raw": "GL",
+      "n3_raw": "304"
+    },
+    {
+      "name": "French Southern and Antarctic Lands",
+      "iso2": "TF",
+      "geography_key": "TF",
+      "fips": "FS",
+      "iso2_raw": "TF",
+      "n3_raw": "260"
+    },
+    {
+      "name": "East Timor",
+      "iso2": "TL",
+      "geography_key": "TL",
+      "fips": "TT",
+      "iso2_raw": "TL",
+      "n3_raw": "626"
+    },
+    {
+      "name": "South Africa",
+      "iso2": "ZA",
+      "geography_key": "ZA",
+      "fips": "SF",
+      "iso2_raw": "ZA",
+      "n3_raw": "710"
+    },
+    {
+      "name": "Lesotho",
+      "iso2": "LS",
+      "geography_key": "LS",
+      "fips": "LT",
+      "iso2_raw": "LS",
+      "n3_raw": "426"
+    },
+    {
+      "name": "Mexico",
+      "iso2": "MX",
+      "geography_key": "MX",
+      "fips": "MX",
+      "iso2_raw": "MX",
+      "n3_raw": "484"
+    },
+    {
+      "name": "Uruguay",
+      "iso2": "UY",
+      "geography_key": "UY",
+      "fips": "UY",
+      "iso2_raw": "UY",
+      "n3_raw": "858"
+    },
+    {
+      "name": "Brazil",
+      "iso2": "BR",
+      "geography_key": "BR",
+      "fips": "BR",
+      "iso2_raw": "BR",
+      "n3_raw": "076"
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "BO",
+      "geography_key": "BO",
+      "fips": "BL",
+      "iso2_raw": "BO",
+      "n3_raw": "068"
+    },
+    {
+      "name": "Peru",
+      "iso2": "PE",
+      "geography_key": "PE",
+      "fips": "PE",
+      "iso2_raw": "PE",
+      "n3_raw": "604"
+    },
+    {
+      "name": "Colombia",
+      "iso2": "CO",
+      "geography_key": "CO",
+      "fips": "CO",
+      "iso2_raw": "CO",
+      "n3_raw": "170"
+    },
+    {
+      "name": "Panama",
+      "iso2": "PA",
+      "geography_key": "PA",
+      "fips": "PM",
+      "iso2_raw": "PA",
+      "n3_raw": "591"
+    },
+    {
+      "name": "Costa Rica",
+      "iso2": "CR",
+      "geography_key": "CR",
+      "fips": "CS",
+      "iso2_raw": "CR",
+      "n3_raw": "188"
+    },
+    {
+      "name": "Nicaragua",
+      "iso2": "NI",
+      "geography_key": "NI",
+      "fips": "NU",
+      "iso2_raw": "NI",
+      "n3_raw": "558"
+    },
+    {
+      "name": "Honduras",
+      "iso2": "HN",
+      "geography_key": "HN",
+      "fips": "HO",
+      "iso2_raw": "HN",
+      "n3_raw": "340"
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "SV",
+      "geography_key": "SV",
+      "fips": "ES",
+      "iso2_raw": "SV",
+      "n3_raw": "222"
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "GT",
+      "geography_key": "GT",
+      "fips": "GT",
+      "iso2_raw": "GT",
+      "n3_raw": "320"
+    },
+    {
+      "name": "Belize",
+      "iso2": "BZ",
+      "geography_key": "BZ",
+      "fips": "BH",
+      "iso2_raw": "BZ",
+      "n3_raw": "084"
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "VE",
+      "geography_key": "VE",
+      "fips": "VE",
+      "iso2_raw": "VE",
+      "n3_raw": "862"
+    },
+    {
+      "name": "Guyana",
+      "iso2": "GY",
+      "geography_key": "GY",
+      "fips": "GY",
+      "iso2_raw": "GY",
+      "n3_raw": "328"
+    },
+    {
+      "name": "Suriname",
+      "iso2": "SR",
+      "geography_key": "SR",
+      "fips": "NS",
+      "iso2_raw": "SR",
+      "n3_raw": "740"
+    },
+    {
+      "name": "France",
+      "iso2": "FR",
+      "geography_key": "FR",
+      "fips": "FR",
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "EC",
+      "geography_key": "EC",
+      "fips": "EC",
+      "iso2_raw": "EC",
+      "n3_raw": "218"
+    },
+    {
+      "name": "Puerto Rico",
+      "iso2": "PR",
+      "geography_key": "PR",
+      "fips": "RQ",
+      "iso2_raw": "PR",
+      "n3_raw": "630"
+    },
+    {
+      "name": "Jamaica",
+      "iso2": "JM",
+      "geography_key": "JM",
+      "fips": "JM",
+      "iso2_raw": "JM",
+      "n3_raw": "388"
+    },
+    {
+      "name": "Cuba",
+      "iso2": "CU",
+      "geography_key": "CU",
+      "fips": "CU",
+      "iso2_raw": "CU",
+      "n3_raw": "192"
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "ZW",
+      "geography_key": "ZW",
+      "fips": "ZI",
+      "iso2_raw": "ZW",
+      "n3_raw": "716"
+    },
+    {
+      "name": "Botswana",
+      "iso2": "BW",
+      "geography_key": "BW",
+      "fips": "BC",
+      "iso2_raw": "BW",
+      "n3_raw": "072"
+    },
+    {
+      "name": "Namibia",
+      "iso2": "NA",
+      "geography_key": "NA",
+      "fips": "WA",
+      "iso2_raw": "NA",
+      "n3_raw": "516"
+    },
+    {
+      "name": "Senegal",
+      "iso2": "SN",
+      "geography_key": "SN",
+      "fips": "SG",
+      "iso2_raw": "SN",
+      "n3_raw": "686"
+    },
+    {
+      "name": "Mali",
+      "iso2": "ML",
+      "geography_key": "ML",
+      "fips": "ML",
+      "iso2_raw": "ML",
+      "n3_raw": "466"
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "MR",
+      "geography_key": "MR",
+      "fips": "MR",
+      "iso2_raw": "MR",
+      "n3_raw": "478"
+    },
+    {
+      "name": "Benin",
+      "iso2": "BJ",
+      "geography_key": "BJ",
+      "fips": "BN",
+      "iso2_raw": "BJ",
+      "n3_raw": "204"
+    },
+    {
+      "name": "Niger",
+      "iso2": "NE",
+      "geography_key": "NE",
+      "fips": "NG",
+      "iso2_raw": "NE",
+      "n3_raw": "562"
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "NG",
+      "geography_key": "NG",
+      "fips": "NI",
+      "iso2_raw": "NG",
+      "n3_raw": "566"
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "CM",
+      "geography_key": "CM",
+      "fips": "CM",
+      "iso2_raw": "CM",
+      "n3_raw": "120"
+    },
+    {
+      "name": "Togo",
+      "iso2": "TG",
+      "geography_key": "TG",
+      "fips": "TO",
+      "iso2_raw": "TG",
+      "n3_raw": "768"
+    },
+    {
+      "name": "Ghana",
+      "iso2": "GH",
+      "geography_key": "GH",
+      "fips": "GH",
+      "iso2_raw": "GH",
+      "n3_raw": "288"
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "CI",
+      "geography_key": "CI",
+      "fips": "IV",
+      "iso2_raw": "CI",
+      "n3_raw": "384"
+    },
+    {
+      "name": "Guinea",
+      "iso2": "GN",
+      "geography_key": "GN",
+      "fips": "GV",
+      "iso2_raw": "GN",
+      "n3_raw": "324"
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "GW",
+      "geography_key": "GW",
+      "fips": "PU",
+      "iso2_raw": "GW",
+      "n3_raw": "624"
+    },
+    {
+      "name": "Liberia",
+      "iso2": "LR",
+      "geography_key": "LR",
+      "fips": "LI",
+      "iso2_raw": "LR",
+      "n3_raw": "430"
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "SL",
+      "geography_key": "SL",
+      "fips": "SL",
+      "iso2_raw": "SL",
+      "n3_raw": "694"
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "BF",
+      "geography_key": "BF",
+      "fips": "UV",
+      "iso2_raw": "BF",
+      "n3_raw": "854"
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "CF",
+      "geography_key": "CF",
+      "fips": "CT",
+      "iso2_raw": "CF",
+      "n3_raw": "140"
+    },
+    {
+      "name": "Republic of the Congo",
+      "iso2": "CG",
+      "geography_key": "CG",
+      "fips": "CF",
+      "iso2_raw": "CG",
+      "n3_raw": "178"
+    },
+    {
+      "name": "Gabon",
+      "iso2": "GA",
+      "geography_key": "GA",
+      "fips": "GB",
+      "iso2_raw": "GA",
+      "n3_raw": "266"
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "GQ",
+      "geography_key": "GQ",
+      "fips": "EK",
+      "iso2_raw": "GQ",
+      "n3_raw": "226"
+    },
+    {
+      "name": "Zambia",
+      "iso2": "ZM",
+      "geography_key": "ZM",
+      "fips": "ZA",
+      "iso2_raw": "ZM",
+      "n3_raw": "894"
+    },
+    {
+      "name": "Malawi",
+      "iso2": "MW",
+      "geography_key": "MW",
+      "fips": "MI",
+      "iso2_raw": "MW",
+      "n3_raw": "454"
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "MZ",
+      "geography_key": "MZ",
+      "fips": "MZ",
+      "iso2_raw": "MZ",
+      "n3_raw": "508"
+    },
+    {
+      "name": "eSwatini",
+      "iso2": "SZ",
+      "geography_key": "SZ",
+      "fips": "WZ",
+      "iso2_raw": "SZ",
+      "n3_raw": "748"
+    },
+    {
+      "name": "Angola",
+      "iso2": "AO",
+      "geography_key": "AO",
+      "fips": "AO",
+      "iso2_raw": "AO",
+      "n3_raw": "024"
+    },
+    {
+      "name": "Burundi",
+      "iso2": "BI",
+      "geography_key": "BI",
+      "fips": "BY",
+      "iso2_raw": "BI",
+      "n3_raw": "108"
+    },
+    {
+      "name": "Israel",
+      "iso2": "IL",
+      "geography_key": "IL",
+      "fips": null,
+      "iso2_raw": "IL",
+      "n3_raw": "376"
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "LB",
+      "geography_key": "LB",
+      "fips": "LE",
+      "iso2_raw": "LB",
+      "n3_raw": "422"
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "MG",
+      "geography_key": "MG",
+      "fips": "MA",
+      "iso2_raw": "MG",
+      "n3_raw": "450"
+    },
+    {
+      "name": "Palestine",
+      "iso2": "PS",
+      "geography_key": "PS",
+      "fips": null,
+      "iso2_raw": "PS",
+      "n3_raw": "275"
+    },
+    {
+      "name": "Gambia",
+      "iso2": "GM",
+      "geography_key": "GM",
+      "fips": "GA",
+      "iso2_raw": "GM",
+      "n3_raw": "270"
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "TN",
+      "geography_key": "TN",
+      "fips": "TS",
+      "iso2_raw": "TN",
+      "n3_raw": "788"
+    },
+    {
+      "name": "Algeria",
+      "iso2": "DZ",
+      "geography_key": "DZ",
+      "fips": "AG",
+      "iso2_raw": "DZ",
+      "n3_raw": "012"
+    },
+    {
+      "name": "Jordan",
+      "iso2": "JO",
+      "geography_key": "JO",
+      "fips": "JO",
+      "iso2_raw": "JO",
+      "n3_raw": "400"
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "AE",
+      "geography_key": "AE",
+      "fips": "AE",
+      "iso2_raw": "AE",
+      "n3_raw": "784"
+    },
+    {
+      "name": "Qatar",
+      "iso2": "QA",
+      "geography_key": "QA",
+      "fips": "QA",
+      "iso2_raw": "QA",
+      "n3_raw": "634"
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "KW",
+      "geography_key": "KW",
+      "fips": "KU",
+      "iso2_raw": "KW",
+      "n3_raw": "414"
+    },
+    {
+      "name": "Iraq",
+      "iso2": "IQ",
+      "geography_key": "IQ",
+      "fips": "IZ",
+      "iso2_raw": "IQ",
+      "n3_raw": "368"
+    },
+    {
+      "name": "Oman",
+      "iso2": "OM",
+      "geography_key": "OM",
+      "fips": "MU",
+      "iso2_raw": "OM",
+      "n3_raw": "512"
+    },
+    {
+      "name": "Vanuatu",
+      "iso2": "VU",
+      "geography_key": "VU",
+      "fips": "NH",
+      "iso2_raw": "VU",
+      "n3_raw": "548"
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "KH",
+      "geography_key": "KH",
+      "fips": "CB",
+      "iso2_raw": "KH",
+      "n3_raw": "116"
+    },
+    {
+      "name": "Thailand",
+      "iso2": "TH",
+      "geography_key": "TH",
+      "fips": "TH",
+      "iso2_raw": "TH",
+      "n3_raw": "764"
+    },
+    {
+      "name": "Laos",
+      "iso2": "LA",
+      "geography_key": "LA",
+      "fips": "LA",
+      "iso2_raw": "LA",
+      "n3_raw": "418"
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "MM",
+      "geography_key": "MM",
+      "fips": "BM",
+      "iso2_raw": "MM",
+      "n3_raw": "104"
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "VN",
+      "geography_key": "VN",
+      "fips": "VM",
+      "iso2_raw": "VN",
+      "n3_raw": "704"
+    },
+    {
+      "name": "North Korea",
+      "iso2": "KP",
+      "geography_key": "KP",
+      "fips": "KN",
+      "iso2_raw": "KP",
+      "n3_raw": "408"
+    },
+    {
+      "name": "South Korea",
+      "iso2": "KR",
+      "geography_key": "KR",
+      "fips": "KS",
+      "iso2_raw": "KR",
+      "n3_raw": "410"
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "MN",
+      "geography_key": "MN",
+      "fips": "MG",
+      "iso2_raw": "MN",
+      "n3_raw": "496"
+    },
+    {
+      "name": "India",
+      "iso2": "IN",
+      "geography_key": "IN",
+      "fips": "IN",
+      "iso2_raw": "IN",
+      "n3_raw": "356"
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "BD",
+      "geography_key": "BD",
+      "fips": "BG",
+      "iso2_raw": "BD",
+      "n3_raw": "050"
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "BT",
+      "geography_key": "BT",
+      "fips": "BT",
+      "iso2_raw": "BT",
+      "n3_raw": "064"
+    },
+    {
+      "name": "Nepal",
+      "iso2": "NP",
+      "geography_key": "NP",
+      "fips": "NP",
+      "iso2_raw": "NP",
+      "n3_raw": "524"
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "PK",
+      "geography_key": "PK",
+      "fips": "PK",
+      "iso2_raw": "PK",
+      "n3_raw": "586"
+    },
+    {
+      "name": "Afghanistan",
+      "iso2": "AF",
+      "geography_key": "AF",
+      "fips": "AF",
+      "iso2_raw": "AF",
+      "n3_raw": "004"
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "TJ",
+      "geography_key": "TJ",
+      "fips": "TI",
+      "iso2_raw": "TJ",
+      "n3_raw": "762"
+    },
+    {
+      "name": "Kyrgyzstan",
+      "iso2": "KG",
+      "geography_key": "KG",
+      "fips": "KG",
+      "iso2_raw": "KG",
+      "n3_raw": "417"
+    },
+    {
+      "name": "Turkmenistan",
+      "iso2": "TM",
+      "geography_key": "TM",
+      "fips": "TX",
+      "iso2_raw": "TM",
+      "n3_raw": "795"
+    },
+    {
+      "name": "Iran",
+      "iso2": "IR",
+      "geography_key": "IR",
+      "fips": "IR",
+      "iso2_raw": "IR",
+      "n3_raw": "364"
+    },
+    {
+      "name": "Syria",
+      "iso2": "SY",
+      "geography_key": "SY",
+      "fips": "SY",
+      "iso2_raw": "SY",
+      "n3_raw": "760"
+    },
+    {
+      "name": "Armenia",
+      "iso2": "AM",
+      "geography_key": "AM",
+      "fips": "AM",
+      "iso2_raw": "AM",
+      "n3_raw": "051"
+    },
+    {
+      "name": "Sweden",
+      "iso2": "SE",
+      "geography_key": "SE",
+      "fips": "SW",
+      "iso2_raw": "SE",
+      "n3_raw": "752"
+    },
+    {
+      "name": "Belarus",
+      "iso2": "BY",
+      "geography_key": "BY",
+      "fips": "BO",
+      "iso2_raw": "BY",
+      "n3_raw": "112"
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "UA",
+      "geography_key": "UA",
+      "fips": "UP",
+      "iso2_raw": "UA",
+      "n3_raw": "804"
+    },
+    {
+      "name": "Poland",
+      "iso2": "PL",
+      "geography_key": "PL",
+      "fips": "PL",
+      "iso2_raw": "PL",
+      "n3_raw": "616"
+    },
+    {
+      "name": "Austria",
+      "iso2": "AT",
+      "geography_key": "AT",
+      "fips": "AU",
+      "iso2_raw": "AT",
+      "n3_raw": "040"
+    },
+    {
+      "name": "Hungary",
+      "iso2": "HU",
+      "geography_key": "HU",
+      "fips": "HU",
+      "iso2_raw": "HU",
+      "n3_raw": "348"
+    },
+    {
+      "name": "Moldova",
+      "iso2": "MD",
+      "geography_key": "MD",
+      "fips": "MD",
+      "iso2_raw": "MD",
+      "n3_raw": "498"
+    },
+    {
+      "name": "Romania",
+      "iso2": "RO",
+      "geography_key": "RO",
+      "fips": "RO",
+      "iso2_raw": "RO",
+      "n3_raw": "642"
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "LT",
+      "geography_key": "LT",
+      "fips": "LH",
+      "iso2_raw": "LT",
+      "n3_raw": "440"
+    },
+    {
+      "name": "Latvia",
+      "iso2": "LV",
+      "geography_key": "LV",
+      "fips": "LG",
+      "iso2_raw": "LV",
+      "n3_raw": "428"
+    },
+    {
+      "name": "Estonia",
+      "iso2": "EE",
+      "geography_key": "EE",
+      "fips": "EN",
+      "iso2_raw": "EE",
+      "n3_raw": "233"
+    },
+    {
+      "name": "Germany",
+      "iso2": "DE",
+      "geography_key": "DE",
+      "fips": "GM",
+      "iso2_raw": "DE",
+      "n3_raw": "276"
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "BG",
+      "geography_key": "BG",
+      "fips": "BU",
+      "iso2_raw": "BG",
+      "n3_raw": "100"
+    },
+    {
+      "name": "Greece",
+      "iso2": "GR",
+      "geography_key": "GR",
+      "fips": "GR",
+      "iso2_raw": "GR",
+      "n3_raw": "300"
+    },
+    {
+      "name": "Turkey",
+      "iso2": "TR",
+      "geography_key": "TR",
+      "fips": "TU",
+      "iso2_raw": "TR",
+      "n3_raw": "792"
+    },
+    {
+      "name": "Albania",
+      "iso2": "AL",
+      "geography_key": "AL",
+      "fips": "AL",
+      "iso2_raw": "AL",
+      "n3_raw": "008"
+    },
+    {
+      "name": "Croatia",
+      "iso2": "HR",
+      "geography_key": "HR",
+      "fips": "HR",
+      "iso2_raw": "HR",
+      "n3_raw": "191"
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "CH",
+      "geography_key": "CH",
+      "fips": "SZ",
+      "iso2_raw": "CH",
+      "n3_raw": "756"
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "LU",
+      "geography_key": "LU",
+      "fips": "LU",
+      "iso2_raw": "LU",
+      "n3_raw": "442"
+    },
+    {
+      "name": "Belgium",
+      "iso2": "BE",
+      "geography_key": "BE",
+      "fips": "BE",
+      "iso2_raw": "BE",
+      "n3_raw": "056"
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "NL",
+      "geography_key": "NL",
+      "fips": "NL",
+      "iso2_raw": "NL",
+      "n3_raw": "528"
+    },
+    {
+      "name": "Portugal",
+      "iso2": "PT",
+      "geography_key": "PT",
+      "fips": "PO",
+      "iso2_raw": "PT",
+      "n3_raw": "620"
+    },
+    {
+      "name": "Spain",
+      "iso2": "ES",
+      "geography_key": "ES",
+      "fips": "SP",
+      "iso2_raw": "ES",
+      "n3_raw": "724"
+    },
+    {
+      "name": "Ireland",
+      "iso2": "IE",
+      "geography_key": "IE",
+      "fips": "EI",
+      "iso2_raw": "IE",
+      "n3_raw": "372"
+    },
+    {
+      "name": "New Caledonia",
+      "iso2": "NC",
+      "geography_key": "NC",
+      "fips": "NC",
+      "iso2_raw": "NC",
+      "n3_raw": "540"
+    },
+    {
+      "name": "Solomon Islands",
+      "iso2": "SB",
+      "geography_key": "SB",
+      "fips": "BP",
+      "iso2_raw": "SB",
+      "n3_raw": "090"
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "geography_key": "NZ",
+      "fips": "NZ",
+      "iso2_raw": "NZ",
+      "n3_raw": "554"
+    },
+    {
+      "name": "Australia",
+      "iso2": "AU",
+      "geography_key": "AU",
+      "fips": "AS",
+      "iso2_raw": "AU",
+      "n3_raw": "036"
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "LK",
+      "geography_key": "LK",
+      "fips": "CE",
+      "iso2_raw": "LK",
+      "n3_raw": "144"
+    },
+    {
+      "name": "China",
+      "iso2": "CN",
+      "geography_key": "CN",
+      "fips": "CH",
+      "iso2_raw": "CN",
+      "n3_raw": "156"
+    },
+    {
+      "name": "Taiwan",
+      "iso2": "TW",
+      "geography_key": "TW",
+      "fips": "TW",
+      "iso2_raw": "CN-TW",
+      "n3_raw": "158"
+    },
+    {
+      "name": "Italy",
+      "iso2": "IT",
+      "geography_key": "IT",
+      "fips": "IT",
+      "iso2_raw": "IT",
+      "n3_raw": "380"
+    },
+    {
+      "name": "Denmark",
+      "iso2": "DK",
+      "geography_key": "DK",
+      "fips": "DA",
+      "iso2_raw": "DK",
+      "n3_raw": "208"
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "geography_key": "GB",
+      "fips": "UK",
+      "iso2_raw": "GB",
+      "n3_raw": "826"
+    },
+    {
+      "name": "Iceland",
+      "iso2": "IS",
+      "geography_key": "IS",
+      "fips": "IC",
+      "iso2_raw": "IS",
+      "n3_raw": "352"
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "AZ",
+      "geography_key": "AZ",
+      "fips": "AJ",
+      "iso2_raw": "AZ",
+      "n3_raw": "031"
+    },
+    {
+      "name": "Georgia",
+      "iso2": "GE",
+      "geography_key": "GE",
+      "fips": "GG",
+      "iso2_raw": "GE",
+      "n3_raw": "268"
+    },
+    {
+      "name": "Philippines",
+      "iso2": "PH",
+      "geography_key": "PH",
+      "fips": "RP",
+      "iso2_raw": "PH",
+      "n3_raw": "608"
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "MY",
+      "geography_key": "MY",
+      "fips": "MY",
+      "iso2_raw": "MY",
+      "n3_raw": "458"
+    },
+    {
+      "name": "Brunei",
+      "iso2": "BN",
+      "geography_key": "BN",
+      "fips": "BX",
+      "iso2_raw": "BN",
+      "n3_raw": "096"
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "SI",
+      "geography_key": "SI",
+      "fips": "SI",
+      "iso2_raw": "SI",
+      "n3_raw": "705"
+    },
+    {
+      "name": "Finland",
+      "iso2": "FI",
+      "geography_key": "FI",
+      "fips": "FI",
+      "iso2_raw": "FI",
+      "n3_raw": "246"
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "SK",
+      "geography_key": "SK",
+      "fips": "LO",
+      "iso2_raw": "SK",
+      "n3_raw": "703"
+    },
+    {
+      "name": "Czechia",
+      "iso2": "CZ",
+      "geography_key": "CZ",
+      "fips": "EZ",
+      "iso2_raw": "CZ",
+      "n3_raw": "203"
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "ER",
+      "geography_key": "ER",
+      "fips": "ER",
+      "iso2_raw": "ER",
+      "n3_raw": "232"
+    },
+    {
+      "name": "Japan",
+      "iso2": "JP",
+      "geography_key": "JP",
+      "fips": "JA",
+      "iso2_raw": "JP",
+      "n3_raw": "392"
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "PY",
+      "geography_key": "PY",
+      "fips": "PA",
+      "iso2_raw": "PY",
+      "n3_raw": "600"
+    },
+    {
+      "name": "Yemen",
+      "iso2": "YE",
+      "geography_key": "YE",
+      "fips": "YM",
+      "iso2_raw": "YE",
+      "n3_raw": "887"
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "geography_key": "SA",
+      "fips": "SA",
+      "iso2_raw": "SA",
+      "n3_raw": "682"
+    },
+    {
+      "name": "Antarctica",
+      "iso2": "AQ",
+      "geography_key": "AQ",
+      "fips": "AY",
+      "iso2_raw": "AQ",
+      "n3_raw": "010"
+    },
+    {
+      "name": "Northern Cyprus",
+      "iso2": null,
+      "geography_key": "NE:1159320531",
+      "fips": null,
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "CY",
+      "geography_key": "CY",
+      "fips": "CY",
+      "iso2_raw": "CY",
+      "n3_raw": "196"
+    },
+    {
+      "name": "Morocco",
+      "iso2": "MA",
+      "geography_key": "MA",
+      "fips": "MO",
+      "iso2_raw": "MA",
+      "n3_raw": "504"
+    },
+    {
+      "name": "Egypt",
+      "iso2": "EG",
+      "geography_key": "EG",
+      "fips": "EG",
+      "iso2_raw": "EG",
+      "n3_raw": "818"
+    },
+    {
+      "name": "Libya",
+      "iso2": "LY",
+      "geography_key": "LY",
+      "fips": "LY",
+      "iso2_raw": "LY",
+      "n3_raw": "434"
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "ET",
+      "geography_key": "ET",
+      "fips": "ET",
+      "iso2_raw": "ET",
+      "n3_raw": "231"
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "DJ",
+      "geography_key": "DJ",
+      "fips": "DJ",
+      "iso2_raw": "DJ",
+      "n3_raw": "262"
+    },
+    {
+      "name": "Somaliland",
+      "iso2": null,
+      "geography_key": "NE:1159321259",
+      "fips": null,
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Uganda",
+      "iso2": "UG",
+      "geography_key": "UG",
+      "fips": "UG",
+      "iso2_raw": "UG",
+      "n3_raw": "800"
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "RW",
+      "geography_key": "RW",
+      "fips": "RW",
+      "iso2_raw": "RW",
+      "n3_raw": "646"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "geography_key": "BA",
+      "fips": "BK",
+      "iso2_raw": "BA",
+      "n3_raw": "070"
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "MK",
+      "geography_key": "MK",
+      "fips": "MK",
+      "iso2_raw": "MK",
+      "n3_raw": "807"
+    },
+    {
+      "name": "Republic of Serbia",
+      "iso2": "RS",
+      "geography_key": "RS",
+      "fips": "RI",
+      "iso2_raw": "RS",
+      "n3_raw": "688"
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "ME",
+      "geography_key": "ME",
+      "fips": "MJ",
+      "iso2_raw": "ME",
+      "n3_raw": "499"
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "XK",
+      "geography_key": "XK",
+      "fips": "KV",
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "TT",
+      "geography_key": "TT",
+      "fips": "TD",
+      "iso2_raw": "TT",
+      "n3_raw": "780"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "SS",
+      "geography_key": "SS",
+      "fips": null,
+      "iso2_raw": "SS",
+      "n3_raw": "728"
+    }
+  ],
+  "crosswalk_basis": "Natural Earth v5.1.2 FIPS_10 to ISO_A2_EH; -99 remains unmapped. No FIPS/ISO identity assumption.",
+  "unmapped_geography": [
+    {
+      "name": "Norway",
+      "iso2": "NO",
+      "geography_key": "NO",
+      "fips": null,
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Israel",
+      "iso2": "IL",
+      "geography_key": "IL",
+      "fips": null,
+      "iso2_raw": "IL",
+      "n3_raw": "376"
+    },
+    {
+      "name": "Palestine",
+      "iso2": "PS",
+      "geography_key": "PS",
+      "fips": null,
+      "iso2_raw": "PS",
+      "n3_raw": "275"
+    },
+    {
+      "name": "Northern Cyprus",
+      "iso2": null,
+      "geography_key": "NE:1159320531",
+      "fips": null,
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "Somaliland",
+      "iso2": null,
+      "geography_key": "NE:1159321259",
+      "fips": null,
+      "iso2_raw": "-99",
+      "n3_raw": "-99"
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "SS",
+      "geography_key": "SS",
+      "fips": null,
+      "iso2_raw": "SS",
+      "n3_raw": "728"
+    }
+  ]
+}

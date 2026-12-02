@@ -1,0 +1,37 @@
+{
+  "captured_at": "2026-10-19T08:10:54.011797+00:00",
+  "geography_license": "Public domain: https://www.naturalearthdata.com/about/terms-of-use/",
+  "code_license": "MIT, retained alongside each library",
+  "files": [
+    {
+      "path": "countries.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+      "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+      "bytes": 838726
+    },
+    {
+      "path": "d3-geo-3.1.1.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js",
+      "sha256": "23e574f1e8d4716d622bce45356a379b66a277162b145f5f147e4c8daefb73d2",
+      "bytes": 36329
+    },
+    {
+      "path": "d3-array-3.2.4.min.js",
+      "url": "https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js",
+      "sha256": "80aa70d0cd17dabddf6d056494ea17926a45a69da8b7850220aace331bad671d",
+      "bytes": 17204
+    },
+    {
+      "path": "d3-geo-LICENSE.txt",
+      "url": "https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/LICENSE",
+      "sha256": "3e3edc1224eec9c39cd26491a21304a62883c1e5b6a65c5283ccc7a6cc94baee",
+      "bytes": 1857
+    },
+    {
+      "path": "d3-array-LICENSE.txt",
+      "url": "https://cdn.jsdelivr.net/npm/d3-array@3.2.4/LICENSE",
+      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4",
+      "bytes": 731
+    }
+  ]
+}

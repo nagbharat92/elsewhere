@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Elsewhere: October 2026 news coverage proof</title>
+<script>
+(() => {
+  const param = new URLSearchParams(window.location.search).get("scoutTheme");
+  const theme =
+    param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.setAttribute("data-theme", theme);
+})();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+* {box-sizing:border-box}
+body {margin:0;padding:24px;background:var(--cp-bg);color:var(--cp-text);font:16px/1.45 "Segoe UI",Aptos,Calibri,-apple-system,BlinkMacSystemFont,sans-serif}
+h1 {font-size:24px;margin:0 0 8px} h2 {font-size:21px} h3 {font-size:18px}
+p {margin:8px 0 16px} a {color:var(--cp-link)} small,.muted {color:var(--cp-text-muted)}
+button,select {font:inherit;padding:8px;border:1px solid var(--cp-border-strong);border-radius:.625rem;background:var(--cp-surface);color:var(--cp-text)}
+button:hover,select:hover {border-color:var(--cp-accent)} button:active {background:var(--cp-accent-soft)}
+:focus-visible {outline:3px solid var(--cp-accent);outline-offset:3px}
+.controls {display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.layout {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,1fr);gap:24px}
+section {min-width:0} svg {width:100%;height:auto;display:block;max-height:680px}
+.sphere {fill:var(--cp-surface-soft);stroke:var(--cp-border-strong)}
+.country {stroke:var(--cp-bg-elevated);stroke-width:.6;cursor:pointer}
+.country:hover {stroke:var(--cp-text);stroke-width:1.6}
+.country.selected {stroke:var(--cp-text);stroke-width:2}
+.texture {pointer-events:none}
+.legend {display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.swatch {display:inline-block;width:24px;height:16px;vertical-align:middle;border:1px solid var(--cp-border-strong)}
+.low {background:var(--cp-border-strong)} .normal {background:var(--cp-surface)} .high {background:var(--cp-accent)}
+.fog {background:repeating-linear-gradient(45deg,var(--cp-surface) 0 4px,var(--cp-text-muted) 4px 5px)}
+article {border-top:1px solid var(--cp-border);padding:16px 0}
+.translated,.original {font-size:17px;font-weight:400;line-height:1.4;margin:4px 0}
+.original {color:var(--cp-text)} .meta {font-size:13px;color:var(--cp-text-muted)}
+#status {padding:12px;border:1px solid var(--cp-border);background:var(--cp-surface)}
+details {margin:24px 0;border-top:1px solid var(--cp-border);padding-top:16px}
+pre {font:12px/1.4 Consolas,"Courier New",Courier,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px) {body{padding:16px}.layout{grid-template-columns:1fr}svg{max-height:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Observed article activity + source visibility</h1>
+<p>October 2026 research snapshot, not live news. Country colour shows relative coverage; hatching shows observed source breadth.</p>
+<p id="status" role="status">Loading local evidence contracts…</p>
+</header>
+<div class="controls">
+<label>Stream <select id="stream"><option value="combined">English + translingual</option><option value="english">English only</option></select></label>
+<label>Baseline <select id="baseline"><option value="8sunday">8 previous Sundays</option><option value="14day">14 previous days</option><option value="7day">7 previous days</option></select></label>
+<label>Country <select id="country"><option value="">Select a polygon or country</option></select></label>
+<button id="west" type="button">Rotate west</button><button id="east" type="button">Rotate east</button>
+</div>
+<main class="layout">
+<section aria-label="Globe and legend">
+<svg id="globe" viewBox="0 0 640 640" role="img" aria-label="Orthographic globe, observed activity colour and source-breadth hatching. Use the country selector for keyboard access.">
+<defs>
+<pattern id="sparseHatch" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 9L9 0M7 11L11 7" stroke="var(--cp-text-muted)" stroke-width="1" opacity=".55"/></pattern>
+<pattern id="unknownHatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="var(--cp-text-muted)" stroke-width="1" opacity=".6"/></pattern>
+</defs>
+<path id="sphere" class="sphere"/><g id="land"></g><g id="fog" class="texture"></g>
+</svg>
+<div class="legend"><span><i class="swatch low"></i> Lower activity (−4)</span><span><i class="swatch normal"></i> Baseline (0)</span><span><i class="swatch high"></i> Higher (+4)</span></div>
+<p class="meta">Colour: regularised log-MAD anomaly, not impact or probability. Display clamped to −4…+4, exact values in panel. Sparse scores are not coloured.</p>
+<div class="legend"><span><i class="swatch fog"></i> Hatch: low observed source breadth</span><span>Dense hatch: unavailable / unmapped</span></div>
+<p id="visibilityLegend" class="meta">Visibility threshold will load with actual data.</p>
+<p class="meta">Fog describes observed source breadth and persistence, never confidence, weather, safety or absence of news. Geography: Natural Earth 1:110m; small countries can be hard to hit. Rotation is manual.</p>
+</section>
+<section id="reading" aria-live="polite">
+<h2>Choose a country</h2><p>The reading panel shows a spike explanation only if listed in the author's top 15, plus the latest captured homepage modules for eight sampled countries.</p>
+</section>
+</main>
+<details id="sources"><summary>Sources, times and limits</summary><div id="sourceContent"></div></details>
+<details><summary>Other depths: actual evidence contracts</summary><div id="depths"></div></details>
+<script src="vendor/d3-array-3.2.4.min.js"></script>
+<script src="vendor/d3-geo-3.1.1.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

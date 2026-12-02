@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+node_modules/
+/final/
+/refinement/
+/research/
