@@ -4,6 +4,8 @@ Elsewhere is a personal, noncommercial research project about making world news 
 
 ## Run the demo
 
+**[Open the live demo on GitHub Pages](https://nagbharat92.github.io/elsewhere/).**
+
 From the repository root, run:
 
 ```sh
