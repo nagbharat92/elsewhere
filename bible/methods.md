@@ -1,0 +1,33 @@
+# Collection and analysis
+
+The methods below describe the October 2026 research, not a running collector. Start with the [provider archive inventories](retention.md#archive-inventories) for exact identities and checksums, and use [worked examples](examples.md) to understand the output.
+
+## World: distinct URLs associated with a place
+
+1. Make a complete 15-minute grid in UTC for the target day and baseline days. For October 18, 2026 the collection used October 4–18 plus August 23 and 30 and September 6, 13, 20, and 27. The eight Sunday baseline dates are those six additional Sundays plus October 4 and 11. The shorter baselines use October 4–17 and October 11–17.
+2. Fetch English and translingual [GDELT events and mentions](https://data.gdeltproject.org/documentation/GDELT-Event_Codebook-V2.0.pdf). Record archive filename, day, stream, role, access time, status, byte count and SHA-256. Verify the archive and account for every expected update. The world bundle also includes both streams of target-day GKG for evidence inspection.
+3. Join each web `MentionIdentifier` to `ActionGeo_CountryCode` by the event identifier **within the same stream**. Maintain exact distinct URL sets by country and UTC import day. The combined view unions those sets; it does not add overlapping URLs or use `NumMentions`. Leave missing joins and missing country codes explicit. Some isolated baseline Sundays are left-censored: their mentions can refer to exports before the sampled date.
+4. Compute `z = (log1p(target) - median(log1p(baseline))) / max(1.4826 * MAD, 0.25)`, where MAD is median absolute deviation of the log baseline. An eligible baseline has median at least 5 URLs, at least 50 total, and nonzero counts on at least 80% of its dates. Retain sparse values for inspection but do not color them as if eligible. Clamp only the displayed color from −4 to +4. The score is not a probability.
+5. In a separate measure, let `P` be the number of source hosts seen on at least half the baseline dates, rounded up. Visibility is `ln(1 + P) * fraction_of_baseline_days_with_nonzero_counts`. The prototype hatches the bottom third of measured visibility for the selected stream and baseline, with a different mark for missing coverage. Hosts do not count as independent newsrooms.
+
+Compare same-weekday, 14-day, and 7-day baselines and both stream views. The research recommends the eight same weekdays provisionally: among the top 15 combined spikes, the 14-day view retained 10 of 15 and the 7-day view 9 of 15. Do not mistake UTC import time for publication or event time. See the [provider country lookup](https://data.gdeltproject.org/api/v2/guides/LOOKUP-COUNTRIES.TXT) and [geography crosswalk](../contract/index.json): for example `AU = Austria`, `AS = Australia`, `JA = Japan`, and `SF = South Africa` in the provider's country codes.
+
+## Region: co-mentions, not relationships
+
+Use the [Global Knowledge Graph (GKG)](https://data.gdeltproject.org/documentation/GDELT-Global_Knowledge_Graph_Codebook-V2.1.pdf) for the complete target day. Read logical records, not physical lines: accumulate through the next record ID, split only the first 26 tabs to retain all 27 fields, and log any Windows-1252 fallback. Check archive hashes and ZIP CRCs; 69 records contained multiline Extras and 63 required the encoding fallback in this capture.
+
+Read location codes, exclude ocean codes, and leave opaque codes unmapped. Within each URL, union extracted country sets across repeated versions and streams; retain a separate English union. Form unordered pairs and contribute one count per distinct URL per pair. Record denominators before and after mapping. Compare all results with limits of 8 and 20 countries per document; do not silently substitute either cutoff. A broad list can dominate pair counts, but a real multilateral article can also have many countries. Exact titles, URLs, and hosts can identify potential syndication, not prove editorial independence.
+
+A reviewed document can support a **specific attributed statement**. The aggregate line remains `co_mention_untyped`. Record why a reviewed record is included or rejected, its language provenance, the few paragraphs actually inspected, and the difference between the observed extraction and the researcher's reading.
+
+## Country: what one newsroom showed at a particular time
+
+Sample selected homepage modules on a real five-batch, 30-minute schedule across two hours. Keep the UTC access time, monotonic elapsed time, newsroom timezone/local day, final URL, HTTP outcome and byte cap, response hash, selector rule, top-three ranks, and whether rendered prominence was tested. Separate corrections into their own timed schedule rather than revising the earlier capture as if it were correct. Compare lead URL, top-three set, and same-URL title changes separately. Do not infer publication time from capture time, the URL date, or module order.
+
+The completed sample covers nine newsrooms in eight countries. Brazil is the only two-publisher comparison. The early feed study found agreement in just two of seven comparable RSS/homepage first items; the homepages were HTML observations, not visual prominence tests. Translation is useful but can alter the actor, urgency, or certainty. For each translated item, keep original language, provider/version when available, source and request times, cache provenance, review scope, and concrete flags. The historical translation endpoint was experimental and undocumented, not a production dependency.
+
+## Story: bounded discovery with fixed cutoffs
+
+Manually seed a stable story ID with office, candidates, geography, year, and round. The Brazil example used October 12 through October 18 UTC for discovery. The [DOC API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/) yielded two HTTP 429 responses and two HTTP 200 responses with `{}`, not usable results. The fallback sampled GKG at 00:00, 06:00, 12:00, and 18:00 UTC in both streams, only four of 96 daily updates per stream. Use broad matching for candidates, then manually review identity, publication or modification time, and whether the record is an update, a repeat, syndicated, or merely related.
+
+Label the snapshots **retrospective**. For each claim, preserve the cutoff in the story timezone, supporting source IDs, time metadata as recorded (including conflicts), and what is still uncertain. A current or later-edited page cannot prove what was visible before the cutoff. Keep story geography, outlet location, source language, and provider processing stream separate. Do not infer location from a country-code domain or treat a wire copy as additional corroboration.

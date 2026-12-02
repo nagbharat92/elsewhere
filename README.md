@@ -2,6 +2,8 @@
 
 Elsewhere is a personal, noncommercial research project about making world news easier to orient in. The idea is to start with a globe, then move from a world view to regional connections, local newsroom coverage, and the history of a single story. This repository contains the working October 2026 browser proof, not a live news service.
 
+Read the [research bible](bible/) for the product decisions, collection methods, worked examples, source metadata, and what the repository preserves.
+
 ## Run the demo
 
 **[Open the live demo on GitHub Pages](https://nagbharat92.github.io/elsewhere/).**
